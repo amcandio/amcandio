@@ -8,6 +8,8 @@ I was a member of the Argentine team at the International Mathematical Olympiad 
 
 ### Writing & Talks
 
+- **[Making np.searchsorted up to 25× Faster in NumPy 2.5
+](https://blog.scientific-python.org/numpy/searchsorted/)**
 - **[Hacking the Shortest Paths](https://blog.scientific-python.org/networkx/hacking-shortest-paths/)**
 - **[Cómo se resuelve un problema](https://www.ted.com/talks/alejandro_candioti_como_se_resuelve_un_problema)** - TED Talk
 
