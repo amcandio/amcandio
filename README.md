@@ -1,8 +1,8 @@
 # Alejandro Candioti
 
-**Principal Software Engineer at AWS** · **[NetworkX Core Developer](https://networkx.org/documentation/stable/developer/about_us.html)** · Open-source contributor
+**Principal Software Engineer at AWS** · **[NetworkX Maintainer](https://networkx.org/documentation/stable/developer/about_us.html)** · Open-source contributor
 
-I lead traffic engineering for the **[AWS Backbone](https://aws.amazon.com/about-aws/global-infrastructure/global-network/)**, working on network controllers, algorithms, and infrastructure at scale. In my spare time, I contribute to open-source projects, primarily NetworkX.
+I lead traffic engineering for the **[AWS Global Network](https://aws.amazon.com/about-aws/global-infrastructure/global-network/)**, working on network controllers, algorithms, and infrastructure at scale. In my spare time, I contribute to open-source projects, primarily NetworkX.
 
 I was a member of the Argentine team at the International Mathematical Olympiad (IMO) in 2011 and 2012, receiving Honorable Mention both years.
 
